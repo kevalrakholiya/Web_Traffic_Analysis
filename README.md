@@ -223,6 +223,12 @@ This project demonstrates the ability to:
 - Incremental loads from **GA4 APIs** into the same star schema  
 - Advanced **predictive modeling for user retention**  
 - Implementation of **cohort and funnel analysis**  
-- AI-driven anomaly detection for traffic patterns  
+- AI-driven anomaly detection for traffic patterns
 
 ---
+
+## Author
+
+**Keval Rakholiya**: designed and built this project end to end, from data preparation and modeling through testing, CI and documentation.
+
+[Portfolio](https://kevalrakholiya.com) · [LinkedIn](https://www.linkedin.com/in/kevalrakholiya/) · [GitHub](https://github.com/kevalrakholiya)
